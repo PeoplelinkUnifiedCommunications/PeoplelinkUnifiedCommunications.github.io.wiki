@@ -8,9 +8,9 @@ User can join instantly from anywhere/ anytime with just a single click on URL w
 1)Unlike other applications in the market like Skype/ Webex/ Cisco which need the installation of application  on workstation/ laptop/ mobile that occupies space, instaVC doesn’t need the installation.   
 2)With just a  single click on the link, users can join the VC from  Windows, Mac, iOS and Android with any browser like Internet Explorer, Google chrome, Firefox, Opera and Safari.         
 ### DESCRIPTION OF THE MAIN PRODUCT ELEMENTS:  
-1)User can “START CONFERENCE” by being a HOST and send invitations to participate in the VC.  
-2)“JOIN CONFERENCE” is a scheduled conference where the Host can schedule or someone else can do it.  
-3)“INSTA CONFERENCE” can be done from the contact list of P2P (Peer to peer) either in an organisation or in a team within the specific zone/ company/ working party.   
+1. User can “START CONFERENCE” by being a HOST and send invitations to participate in the VC.  
+2. “JOIN CONFERENCE” is a scheduled conference where the Host can schedule or someone else can do it.  
+3. “INSTA CONFERENCE” can be done from the contact list of P2P (Peer to peer) either in an organisation or in a team within the specific zone/ company/ working party.   
 ### DESCRIPTION ON HOW TO USE/ OPERATE THE PRODUCT:    
 1)Login and Password Recovery.  
 2)Dashboard, Schedule Meeting and Meetings List.   
