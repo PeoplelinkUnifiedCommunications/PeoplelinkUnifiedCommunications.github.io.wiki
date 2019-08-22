@@ -13,8 +13,8 @@ User can join instantly from anywhere/ anytime with just a single click on URL w
 2)“JOIN CONFERENCE” is a scheduled conference where the Host can schedule or someone else can do it.  
 3)“INSTA CONFERENCE” can be done from the contact list of P2P (Peer to peer) either in an organization or in a team within the specific zone/ company/ working party.   
 ### DESCRIPTION ON HOW TO USE/ OPERATE THE PRODUCT:    
-1)Login and Password Recovery.  
-2)Dashboard, Schedule Meeting and Meetings List.   
+1. Login and Password Recovery.  
+2. Dashboard, Schedule Meeting and Meetings List.   
 ### **HOW DO I BEGIN?**  
 ### **LANDING PAGE**:   
 1)Navigate to [Landing Page](https://instavc.com/)  
