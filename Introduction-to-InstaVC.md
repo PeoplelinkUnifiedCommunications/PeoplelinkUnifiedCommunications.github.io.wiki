@@ -12,4 +12,7 @@ User can join instantly from anywhere/ anytime with just a single click on URL w
 1. “INSTA CONFERENCE” can be done from the contact list of P2P (Peer to peer) either in an organization or in a team within the specific zone/ company/ working party.   
 ### DESCRIPTION ON HOW TO USE/ OPERATE THE PRODUCT:    
 1. Login and Password Recovery.  
-1. Dashboard, Schedule Meeting and Meetings List.   
+1. Dashboard, Schedule Meeting and Meetings List.  
+### TECHNICAL SPECIFICATIONS:
+* The application doesn’t need any storage space, over and above plugins aren’t required too.
+* instaVC uses your browser’s built-in libraries to send/receive audio and video. This technology is called “WebRTC” which offers end-end encryption between peers on almost any server ensuring safe, private and secure real-time communications, unlike other technologies that are used in the market momentarily.    
