@@ -1,8 +1,8 @@
 Welcome to the aws_instavc_docs wiki!
 # instaVC      
-“instaVC” is a Unified Meeting Experience product that brings HD video conferencing, mobility and web meetings together where people can connect virtually by video display unit either by confronting(head to head) or in a congregation (group).      
+“instaVC” is a Unified Meeting Experience product that brings HD video conferencing, mobility and web meetings together where people can connect virtually in real-time by video display unit either by confronting(head to head) or in a congregation (group).      
 ### USE/ PURPOSE:      
-User can join instantly from anywhere/ anytime with just a single click on URL with crystal-clear video conversation and high-quality screen sharing with up to 30 users.   
+User can join instantly from anywhere/ anytime with just a single click on URL with crystal-clear video conversation and high-quality screen sharing.   
 ### FEATURES:      
 1. Unlike other applications in the market like Skype/ Webex/ Cisco which need the installation of the application on workstation/ laptop/ mobile that occupies space, instaVC doesn’t need the installation.   
 1. With just a  single click on the link, users can join the VC from  Windows, Mac, iOS, and Android with any browser like Internet Explorer, Google Chrome, Firefox, Opera and Safari.         
