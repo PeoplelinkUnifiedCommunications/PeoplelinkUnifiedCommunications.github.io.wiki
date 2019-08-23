@@ -15,4 +15,15 @@ User can join instantly from anywhere/ anytime with just a single click on URL w
 1. Dashboard, Schedule Meeting and Meetings List.  
 ### TECHNICAL SPECIFICATIONS:
 * The application doesn’t need any storage space, over and above plugins aren’t required too.
-* instaVC uses your browser’s built-in libraries to send/receive audio and video. This technology is called “WebRTC” which offers end-end encryption between peers on almost any server ensuring safe, private and secure real-time communications, unlike other technologies that are used in the market momentarily.    
+* instaVC uses your browser’s built-in libraries to send/receive audio and video. This technology is “WebRTC” which offers end-end encryption between peers on almost any server ensuring safe, private and secure real-time communications   
+* We recommend Chrome and FireFox browsers as they have the best support for WebRTC.
+### instaVC Benefits:           
+> Save your time       -> Join with just a single click on the URL       
+> Easy-to-use          -> No installation is needed either on mobile or laptop      
+> Collaboration tools  -> Content sharing, screen sharing, whiteboard, and chat  
+> Real-life impressions-> Socially connect for meetings from anywhere/ anytime for VC           
+> Security             -> High end-to-end encryption where security risks are out of the question    
+
+
+
+   
