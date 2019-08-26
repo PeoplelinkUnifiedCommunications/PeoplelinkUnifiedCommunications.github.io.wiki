@@ -5,7 +5,9 @@
 ![](http://testsynergyclient.instavc.com/screenshot/sign_up_2.png)    
 1. Select Sign Up.  
 ![](http://testsynergyclient.instavc.com/screenshot/sign_up_3.png)    
-1. Enter the verification code that was sent to your registered email address.  
+1. Enter the verification code that was sent to your registered email address. 
+The verification code seems to be like below.    
+![](http://testsynergyclient.instavc.com/screenshot/forgot_pwd_3.png)
 1. Click on the Verify button.   
 ![](http://testsynergyclient.instavc.com/screenshot/sign_up_4.png)       
 1. If the verification code is invalid, it would pop-up a message 
