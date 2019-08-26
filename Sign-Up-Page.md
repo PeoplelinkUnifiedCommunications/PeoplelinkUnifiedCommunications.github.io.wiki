@@ -7,6 +7,11 @@
 ![](http://testsynergyclient.instavc.com/screenshot/sign_up_3.png)    
 1. Enter the verification code that was sent to your registered email address.  
 1. Click on the Verify button.   
-![](http://testsynergyclient.instavc.com/screenshot/sign_up_4.png)
-If the verification code invalid, it would pop-up a message    
-
+![](http://testsynergyclient.instavc.com/screenshot/sign_up_4.png)       
+1. If the verification code is invalid, it would pop-up a message 
+ 
+![](http://testsynergyclient.instavc.com/screenshot/Sign_up_5.png)   
+      
+7. Now, re-enter the confirmation code and click on verify.    
+![](http://testsynergyclient.instavc.com/screenshot/sign_up_4.png)    
+     
