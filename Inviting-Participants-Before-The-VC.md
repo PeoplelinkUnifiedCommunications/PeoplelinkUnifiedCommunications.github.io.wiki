@@ -32,5 +32,4 @@ NEED TO UPLOAD THE IMAGE HERE
 ![](http://testsynergyclient.instavc.com/screenshot/inviting_participants_before_vc_10.png)     
 > ### **JOINED THE CONFERENCE**     
   
-
 ![](http://testsynergyclient.instavc.com/screenshot/start_conference_5.png)
