@@ -1,11 +1,11 @@
 ### WHITEBOARD     
 **This on-screen shared notebook/ whiteboard lets the host annotate data as on a physical whiteboard.**
 
-1. Click on Whiteboard at the bottom left corner of the VC.
+1. Click on **Whiteboard** at the bottom left corner of the VC.
 ![](http://testsynergyclient.instavc.com/screenshot/whiteboard_1.png)    
-* At the Host end, whiteboard seems as below
+* At the **Host end**, whiteboard seems as below
 ![](http://testsynergyclient.instavc.com/screenshot/whiteboard_2.png)    
-* At the participant’s side, the whiteboard will appear as below
+* At the **participant’s side**, the whiteboard will appear as below
 ![](http://testsynergyclient.instavc.com/screenshot/Whiteboard_3.png)    
-* Whiteboard has options at the top right corner of the screen such as “Save whiteboard as image”, “Save whiteboard as JSON”, “Upload the image to whiteboard”, “Load saved JSON to whiteboard”, “Share whiteboard(URL will be copied)”.
+* Whiteboard has options at the top right corner of the screen such as **“Save whiteboard as image”, “Save whiteboard as JSON”, “Upload the image to whiteboard”, “Load saved JSON to whiteboard”, “Share whiteboard(URL will be copied)**”.
 ![](http://testsynergyclient.instavc.com/screenshot/whiteboard_4.png)
