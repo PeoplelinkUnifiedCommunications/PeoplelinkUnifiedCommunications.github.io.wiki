@@ -14,5 +14,5 @@
 ![](http://testsynergyclient.instavc.com/screenshot/inviting_participants_during_vc_2.png)
 1. End-user will receive an email in the below format. After clicking on the button “**JOIN CONFERENCE**”, the participant/ end-user will join the VC     
 ![](http://testsynergyclient.instavc.com/screenshot/inviting_participants_during_vc_3.png)   
-1. **Joined Conference **     
+* Conference is initiated from the end-user     
 ![](http://testsynergyclient.instavc.com/screenshot/join_conference_5.png)
