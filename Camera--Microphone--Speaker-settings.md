@@ -13,13 +13,14 @@ When encountered a problem during a video conference or webinar with Camera/ Mic
 1. Click on “ Always allow <https://connect.instavc.com/> to access your camera and microphone “         
 1. Select the Manage button.     
 ![](http://testsynergyclient.instavc.com/screenshot/cms_3.png)            
-* Enabling the Camera settings     
+### ENABLING CAMERA SETTINGS    
 4. Click on Camera.     
 ![](http://testsynergyclient.instavc.com/screenshot/cms_4.png)
 5. Enable the option “Ask before accessing”.       
 This will allow the Camera to access the VC.    
 ![](http://testsynergyclient.instavc.com/screenshot/cms_5.png)  
-* Now navigating back to the settings page to enable Microphone   
+* Now navigating back to the settings page to enable Microphone    
+### ENABLING MICROPHONE SETTINGS   
 ![](http://testsynergyclient.instavc.com/screenshot/cms_6.png)    
 6. Click on Microphone     
 ![](http://testsynergyclient.instavc.com/screenshot/cms_7.png)
