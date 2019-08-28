@@ -7,7 +7,8 @@ Welcome to the aws_instavc_docs wiki!
 Users can join instantly from anywhere/ anytime with just a single click on URL with crystal-clear video conversation and high-quality screen sharing.   
 ### FEATURES:      
 1. Unlike other applications in the market like Skype/ Webex/ Cisco which need the installation of the application on workstation/ laptop/ mobile that occupies space, instaVC doesn’t need the installation.   
-1. With just a  single click on the link, users can join the VC from  Windows, Mac, iOS, and Android with any browser like Internet Explorer, Google Chrome, Firefox, Opera and Safari.         
+1. With just a  single click on the link, users can join the VC from  Windows, Mac, iOS, and Android with any browser like Google Chrome, Mozilla Firefox, Microsoft Edge and Apple Safari.      
+1. Apple Safari and Microsoft Edge have few limitations. So, we recommend the use of Google Chrome and Mozilla Firefox as the best effective browsers for VC.        
 ### DESCRIPTION OF THE MAIN PRODUCT ELEMENTS:  
 1. Users can “START CONFERENCE” by being a HOST and send invitations to participate in the VC.  
 1. “JOIN CONFERENCE” is a scheduled conference where the Host can schedule or someone else can do it.  
