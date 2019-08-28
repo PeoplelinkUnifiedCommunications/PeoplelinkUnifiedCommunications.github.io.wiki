@@ -17,9 +17,7 @@
 1. Click **APPLY**
 ![](http://testsynergyclient.instavc.com/screenshot/dashboard_4.png)
 * Now that the host is set to the other individual, the **host title** is **unavailable**    
- 
-![](http://testsynergyclient.instavc.com/screenshot/dashboard_5.png)    
-
+![](http://testsynergyclient.instavc.com/screenshot/dashboard_5.png)
 **NOTE:**  
 
 > Anytime if the Host wants to set other people as host, then clicking on Viewbox icon beside the username would pop-up the dialogue box “Room Setup” where the changes can be made according to the user’s wish.   
