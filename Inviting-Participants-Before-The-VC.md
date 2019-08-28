@@ -10,7 +10,8 @@
 ![](http://testsynergyclient.instavc.com/screenshot/inviting_participants_before_vc_3.png)   
 ### * **Inviting through Gmail**       
 1. Click on the **Gmail icon**        
-NEED TO UPLOAD THE IMAGE HERE
+NEED TO UPLOAD THE IMAGE HERE    
+
 > This would redirect the user to another page where the Link and Subject would automatically pop-up.     
    
 1. Enter the **email ID** of participants whom you would like to invite for VC        
