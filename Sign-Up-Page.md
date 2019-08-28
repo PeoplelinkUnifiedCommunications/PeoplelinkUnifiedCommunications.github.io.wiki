@@ -11,9 +11,7 @@ The verification code seems to be like below.
 1. Click on the **Verify** button.   
 ![](http://testsynergyclient.instavc.com/screenshot/sign_up_4.png)       
 1. If the verification code is **invalid**, it would pop-up a message 
- 
-![](http://testsynergyclient.instavc.com/screenshot/Sign_up_5.png)   
-      
-7. Now, re-enter the **confirmation code** and click on **verify**.    
+![](http://testsynergyclient.instavc.com/screenshot/Sign_up_5.png)      
+1. Now, re-enter the **confirmation code** and click on **verify**.    
 ![](http://testsynergyclient.instavc.com/screenshot/sign_up_4.png)    
      
