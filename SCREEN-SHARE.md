@@ -10,9 +10,9 @@
 * At the **participant's side**, the view appears like below after accepting to view the content.
 ![](http://testsynergyclient.instavc.com/screenshot/screen_share_5.png)   
 * When participant requests to share the screen with host, at **participant's side** the view appears as below    
-NEED TO UPLOAD IMAGE ** http://testsynergyclient.instavc.com/screenshot/screen_share_9.png
-* When participant requests to share the screen with host, at the **Host side** view appears as below    
-NEED TO UPLOAD IMAGE ** screen_share_8 **http://testsynergyclient.instavc.com/screenshot/screen_share_8.png
+![](http://testsynergyclient.instavc.com/screenshot/screen_share_9.png)   
+* When participant requests to share the screen with host, at the **Host side** view appears as below     
+![](http://testsynergyclient.instavc.com/screenshot/screen_share_8.png) 
 * Click on **ALLOW** button to accept the request.    
 ![](http://testsynergyclient.instavc.com/screenshot/screen_share_6.png)
 * When the participant shares the screen with the host, it would appear as below from the **participant side**.
