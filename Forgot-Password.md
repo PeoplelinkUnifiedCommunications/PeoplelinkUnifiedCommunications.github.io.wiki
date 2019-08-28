@@ -15,5 +15,4 @@
 1. Enter the **Email ID** and **Password**. Select the **login** button        
 ![](http://testsynergyclient.instavc.com/screenshot/forgot_pwd_6.png)
 * Successfully Logged In to instaVC      
-
 ![](http://testsynergyclient.instavc.com/screenshot/forgot_pwd_7.png)
