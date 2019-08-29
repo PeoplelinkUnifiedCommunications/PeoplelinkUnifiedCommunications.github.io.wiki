@@ -14,4 +14,4 @@ The verification code seems to be like below.
 ![](http://testsynergyclient.instavc.com/screenshot/Sign_up_5.png)      
 1. Now, re-enter the **confirmation code** and click on **verify**.    
 ![](http://testsynergyclient.instavc.com/screenshot/sign_up_4.png)    
-     
+
