@@ -10,8 +10,7 @@
 ![](http://testsynergyclient.instavc.com/screenshot/inviting_participants_before_vc_3.png)   
 ### * **Inviting through Gmail**       
 1. Click on the **Gmail icon**        
-NEED TO UPLOAD THE IMAGE HERE    
-
+![](http://testsynergyclient.instavc.com/screenshot/inviting_beforevc4.png)
 > This would redirect the user to another page where the Link and Subject would automatically pop-up.     
    
 1. Enter the **email ID** of participants whom you would like to invite for VC        
@@ -31,6 +30,5 @@ NEED TO UPLOAD THE IMAGE HERE
 ![](http://testsynergyclient.instavc.com/screenshot/inviting_participants_before_vc_9.png)
 * After sending an invitation to end-user for joining VC, the end-user needs to click on the **invitation link/ Join Conference** button to join the VC.       
 ![](http://testsynergyclient.instavc.com/screenshot/inviting_participants_before_vc_10.png)     
-> ### **JOINED THE CONFERENCE**     
-  
+* **JOINED THE CONFERENCE**      
 ![](http://testsynergyclient.instavc.com/screenshot/start_conference_5.png)
