@@ -11,13 +11,13 @@
 * [**Login Page**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Login-Page)    
 * [**Forgot Password**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Forgot-Password)      
 * [**Dashboard**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Dashboard)    
-->**Setting up yourself as Host**      
-->**Setting up someone else as Host**    
+-**Setting up yourself as Host**      
+-**Setting up someone else as Host**    
   
 1. **Start Conference**     
 1. **Join Conference**    
 1. **Insta Conference**    
-->**Adding users/ contacts/ people to “My Contacts” sub-menu**   
+-**Adding users/ contacts/ people to “My Contacts” sub-menu**   
 * [**Schedule Meeting**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Schedule-Meeting)     
 * [**Meetings List**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Meetings-List)   
 * [**Inviting Participants Before The VC**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Inviting-Participants-Before-The-VC)     
