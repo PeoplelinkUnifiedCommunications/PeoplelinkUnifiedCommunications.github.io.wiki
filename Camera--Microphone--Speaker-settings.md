@@ -14,27 +14,28 @@ When encountered a problem during a video conference or webinar with Camera/ Mic
 1. Select the **Manage** button.     
 ![](http://testsynergyclient.instavc.com/screenshot/cms_3.png)            
 ### ENABLING CAMERA SETTINGS    
-4. Click on **Camera**.     
+1. Click on **Camera**.     
 ![](http://testsynergyclient.instavc.com/screenshot/cms_4.png)
-5. Enable the option “**Ask before accessing**”.       
+1. Enable the option “**Ask before accessing**”.       
 This will allow the Camera to access the VC.    
 ![](http://testsynergyclient.instavc.com/screenshot/cms_5.png)  
 * Now navigating back to the settings page to enable Microphone    
-### ENABLING MICROPHONE SETTINGS   
+### **ENABLING MICROPHONE SETTINGS**   
+1. Navigate back to the **Settings** Page 
 ![](http://testsynergyclient.instavc.com/screenshot/cms_6.png)    
-6. Click on **Microphone**     
+1. Click on **Microphone**     
 ![](http://testsynergyclient.instavc.com/screenshot/cms_7.png)
-7. Enable the option “**Ask before accessing**”.     
+1. Enable the option “**Ask before accessing**”.     
 This will allow the Microphone to access the VC.    
 ![](http://testsynergyclient.instavc.com/screenshot/cms_8.png)     
-8. Now exit from the Settings page.         
+1. Now exit from the Settings page.         
 Navigate back to instaVC and click on the **Media icon** on the URL.      
-9. Select the **Done** button.     
+1. Select the **Done** button.     
 This will save the changes that were made in the Settings for Media and microphone.    
 ![](http://testsynergyclient.instavc.com/screenshot/cms_9.png)        
-10. **Refresh** the page.          
+1. **Refresh** the page.          
 This will pop-up a window for accessing the Camera and Microphone.     
-11. Click on the **Allow** button.     
+1. Click on the **Allow** button.     
 ![](http://testsynergyclient.instavc.com/screenshot/cms_10.png)  
-12. This will **enable Camera/ Microphone and Speaker** to join the VC.        
+1. This will **enable Camera/ Microphone and Speaker** to join the VC.        
 ![](http://testsynergyclient.instavc.com/screenshot/cms_11.png)
