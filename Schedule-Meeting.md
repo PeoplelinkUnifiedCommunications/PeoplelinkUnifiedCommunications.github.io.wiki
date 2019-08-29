@@ -4,14 +4,11 @@ For Scheduling a meeting,
 ![](http://testsynergyclient.instavc.com/screenshot/schedule_meeting_1.png)  
 1. Fill details in all the fields        
 1. Click on **CREATE** button       
-
+![](http://testsynergyclient.instavc.com/screenshot/schedule_meeting_2.png)
 ### NOTE: 
 
 > While setting the date, by default that particular day's date will be selected. If you wish to Schedule the meeting on some other date, please ensure to change it according to your preference.   
  
-
-
-![](http://testsynergyclient.instavc.com/screenshot/schedule_meeting_2.png)
 1. Click **OK** on the pop-up window.      
 ![](http://testsynergyclient.instavc.com/screenshot/schedule_meeting_3.png)
 1. This will redirect the user to the Meetings List tab where all the meetings will be listed. 
