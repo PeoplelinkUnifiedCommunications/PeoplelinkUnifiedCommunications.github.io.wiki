@@ -8,7 +8,12 @@
 1. Click on “**Apply**”    
 ![](http://testsynergyclient.instavc.com/screenshot/dashboard_2.png)  
 1. After setting up yourself as HOST, the **host title** would show up on the user.    
-![](http://testsynergyclient.instavc.com/screenshot/dashboard_3.png)
+![](http://testsynergyclient.instavc.com/screenshot/dashboard_3.png)    
+### **CALENDAR**    
+1. Click on the Calendar icon     
+![](http://testsynergyclient.instavc.com/screenshot/dashboard_6.png)    
+1. This will display all the schedules for the month which were scheduled in the past, present, and future.    
+![](http://testsynergyclient.instavc.com/screenshot/dashboard_7.png)
 ### SETTING UP SOMEONE ELSE AS HOST           
 * If you wish to set **someone else as HOST** other than yourself, then in the Room Setup dialogue box enter the **email address** of that particular individual      
 1. Click on **Start Conference** button
