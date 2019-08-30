@@ -84,4 +84,8 @@ Insta Conference is inviting one on one within an organization or group.
 * Click on **Accept**     
 ![](http://testsynergyclient.instavc.com/screenshot/insta_conference_8.png)
 * After the end-user accepts the call, VC appears like below.     
-![](http://testsynergyclient.instavc.com/screenshot/insta_conference_9.png)
+![](http://testsynergyclient.instavc.com/screenshot/insta_conference_9.png)     
+
+**NOTE**    
+* The trial period of a user for using instaVC would be 14 days after which the user needs to BUY the license for rooms.  
+* During the trial period, the user can connect with just a single host/ single user.  
