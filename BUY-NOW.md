@@ -40,7 +40,7 @@ Click on **PAY** button
 Click on the **CREATE** button.   
 This will create the room and will be listed under My Rooms sub-menu.     
 ![](http://testsynergyclient.instavc.com/screenshot/vmcu5.png)   
-1. Under **My Rooms** sub-menu list, click on the **SETUP** button beside the room that you have created
+1. Under **My Rooms** sub-menu list, click on the **SETUP** button beside the room that you have created.  
 ![](http://testsynergyclient.instavc.com/screenshot/vmcu6.png)   
 ### **Setting yourself as Host**    
 1. Enable the **checkbox** beside **Set yourself as a host**, **Set the Host password**, and **grant access** to the people for that room.  
