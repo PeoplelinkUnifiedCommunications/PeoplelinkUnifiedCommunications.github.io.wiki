@@ -52,4 +52,24 @@ Click on **APPLY** button
 ![](http://testsynergyclient.instavc.com/screenshot/vmcu7.png)   
 * The **InstaVC Demo** room is configured and is ready for VC.  
 Click on the **JOIN** button to join VC. 
-![](http://testsynergyclient.instavc.com/screenshot/vmcu9.png)
+![](http://testsynergyclient.instavc.com/screenshot/vmcu9.png)   
+> If the host wishes to reconfigure or change the settings of the room, that could be done by clicking on the **Edit** button or **Settings** button depending on the preference of what has to be changed.    
+
+### **Changing Room Name and User count**    
+1. Under My Room sub-menu list, click on the **EDIT** button beside the newly configured room.   
+![](http://testsynergyclient.instavc.com/screenshot/vmcu10.png)
+1. In the Edit Room dialogue box, edit the **Room name** or **User limit**.   
+Click on **UPDATE**.
+![](http://testsynergyclient.instavc.com/screenshot/vmcu11.png)   
+### **Changing the HOST**    
+1. Any time in the near future when the host wants to make another person as a host or make himself as host,   
+Click on the **Settings icon** under My Rooms sub-menu list.  
+![](http://testsynergyclient.instavc.com/screenshot/vmcu12.png)   
+1. **Edit/ Change** the **Hostname**, **Password**, **Add or Remove** users according to your preference.  
+Click on **APPLY** button    
+![](http://testsynergyclient.instavc.com/screenshot/vmcu13.png)     
+### **For checking Calendar**   
+1. Click on Calendar icon under My Rooms sub-menu list   
+![](http://testsynergyclient.instavc.com/screenshot/vmcu14.png)     
+* The Calendar will display the schedule for whole month regarding the past schedules, present and future one's.
+![](http://testsynergyclient.instavc.com/screenshot/vmcu15.png)
