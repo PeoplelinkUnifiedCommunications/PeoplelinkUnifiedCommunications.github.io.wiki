@@ -9,6 +9,7 @@ Clicking the **Buy Now** button on Menu bar would redirect to “**Choose  A Pla
 ![](http://testsynergyclient.instavc.com/screenshot/buy_now_2.png)    
 * For instance, selecting the **Basic** model here.  
 ### **SMB Plans(Host-Based License)**   
+This type of License is beneficial when there are multiple users but just a single host.   
 1. Click on **BUY NOW** button    
 ![](http://testsynergyclient.instavc.com/screenshot/buynow_2.png)
 1. Check the **Billing and Shipping information**.  
