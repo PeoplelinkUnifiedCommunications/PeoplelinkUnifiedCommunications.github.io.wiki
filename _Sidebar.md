@@ -2,7 +2,7 @@
 ### **Page Content**
 
 * [**Home**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki)    
-* [**Introduction to instaVC**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Introduction-to-InstaVC)      
+* [**About instaVC**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Introduction-to-InstaVC)      
 
 ### **Getting Started**    
 
@@ -10,8 +10,8 @@
 * [**Sign Up Page**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Sign-Up-Page)
 * [**Login Page**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Login-Page)    
 * [**Forgot Password**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Forgot-Password)      
-* [**Dashboard**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Dashboard)    
- 
+* [**Dashboard**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Dashboard)   
+  
 * [**Schedule Meeting**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Schedule-Meeting)     
 * [**Meetings List**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Meetings-List)   
 * [**Inviting Participants Before The VC**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Inviting-Participants-Before-The-VC)     
