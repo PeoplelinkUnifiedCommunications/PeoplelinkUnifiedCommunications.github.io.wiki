@@ -1,5 +1,6 @@
-### **HOW DO I BEGIN?**  
-### **LANDING PAGE**:   
+### **HOW DO I BEGIN?**   
+
+### **START A TRIAL**:   
 1. Navigate to [Landing Page](https://instavc.com/)  
 ![Landing Page](http://testsynergyclient.instavc.com/screenshot/Landing_page.png)    
 
