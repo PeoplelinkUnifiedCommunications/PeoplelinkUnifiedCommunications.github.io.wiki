@@ -1,14 +1,13 @@
-### **Wiki!**
-### **Page Content**
+### **Wiki!!!**
+* [**About instaVC**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Introduction-to-InstaVC)
 
-* [**Home**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki)    
-* [**About instaVC**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Introduction-to-InstaVC)      
+### **instaVC Website**
+* [**Sign Up Process**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Sign-Up-Page)   
+* [**Start a trial**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Landing-Page)     
 
-### **Getting Started**    
-
-* [**Landing Page**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Landing-Page)   
-* [**Sign Up Page**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Sign-Up-Page)
-* [**Login Page**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Login-Page)    
+### **instaVC Application**    
+  
+* [**Login Process**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Login-Page)    
 * [**Forgot Password**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Forgot-Password)      
 * [**Dashboard**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Dashboard)   
   
