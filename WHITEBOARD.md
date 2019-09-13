@@ -1,5 +1,5 @@
 ### WHITEBOARD     
-**This on-screen shared notebook/ whiteboard lets the host annotate data as on a physical whiteboard.**
+**This on-screen shared dry-erase whiteboard/ notebook lets the host annotate data as on a physical whiteboard.**
 
 1. Click on **Whiteboard** at the bottom left corner of the VC.
 ![](http://testsynergyclient.instavc.com/screenshot/whiteboard_1.png)    
