@@ -1,5 +1,5 @@
 ### **Wiki!!!**
-* [**About instaVC**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Introduction-to-InstaVC)
+* [**instaVC Insights**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Introduction-to-InstaVC)
 
 ### **instaVC Website**
 * [**Sign Up Process**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Sign-Up-Page)   
@@ -12,7 +12,9 @@
 * [**Dashboard**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Dashboard)   
   
 * [**Schedule Meeting**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Schedule-Meeting)     
-* [**Meetings List**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Meetings-List)   
+* [**Meetings List**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Meetings-List)  
+
+### **VC Page Changes**   
 * [**Inviting Participants Before The VC**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Inviting-Participants-Before-The-VC)     
 * [**Inviting Participants During The VC**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Inviting-Participants-During-The-VC)    
 * [**Camera/ Microphone/ Speakrers Settings**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Camera--Microphone--Speaker-settings)    
