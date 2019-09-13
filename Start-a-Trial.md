@@ -5,7 +5,7 @@
 
 > Now, let's see how we can get into the application with a free trial.    
 
-### **START A TRIAL Process**:   
+### **Process**:   
 1. Navigate to [Landing Page](https://instavc.com/)  
 ![Landing Page](http://testsynergyclient.instavc.com/screenshot/Landing_page.png)    
 
