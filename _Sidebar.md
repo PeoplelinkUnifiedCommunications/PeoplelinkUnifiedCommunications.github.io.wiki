@@ -13,7 +13,7 @@
 * [**Schedule Meeting**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Schedule-Meeting)     
 * [**Meetings List**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Meetings-List)  
 
-### **VC Features**   
+### **instaVC Features**   
 * [**Inviting Participants Before The VC**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Inviting-Participants-Before-The-VC)     
 * [**Inviting Participants During The VC**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Inviting-Participants-During-The-VC)    
 * [**Camera/ Microphone/ Speakrers Settings**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Camera--Microphone--Speaker-settings)    
