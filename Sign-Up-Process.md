@@ -1,4 +1,5 @@
-### SIGN UP PAGE   
+### SIGN UP  
+   
 1. Click on the button **Start a trial** that will redirect to the **Sign Up** page.  
 ![](http://testsynergyclient.instavc.com/screenshot/sign_up_1.png)   
 1. Provide all the required details of **First name, Last name, Email, Password and Confirm Password**.    
