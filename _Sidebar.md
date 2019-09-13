@@ -10,11 +10,10 @@
 * [**Login Process**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Login-Page)    
 * [**Forgot Password**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Forgot-Password)      
 * [**Dashboard**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Dashboard)   
-  
 * [**Schedule Meeting**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Schedule-Meeting)     
 * [**Meetings List**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Meetings-List)  
 
-### **VC Page Changes**   
+### **VC Features**   
 * [**Inviting Participants Before The VC**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Inviting-Participants-Before-The-VC)     
 * [**Inviting Participants During The VC**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Inviting-Participants-During-The-VC)    
 * [**Camera/ Microphone/ Speakrers Settings**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Camera--Microphone--Speaker-settings)    
