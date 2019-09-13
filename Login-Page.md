@@ -1,9 +1,11 @@
 ### LOGIN   
-1. Clicking the **Sign In** button on the landing page will take you to the Login Page.   
+> To **log in** to the instaVC Application, please follow the below procedure.  
+Clicking the **Sign In** button on **Start a trial/ Landing page** will take you to the Login Page.   
+1. Click on **SIGN IN** button   
 [[Login link| https://connect.instavc.com/]]    
 1. Enter the **Email ID** and **Password**     
 ![](http://testsynergyclient.instavc.com/screenshot/log_in_1.png)      
 1. Click on **Log In** button     
 ![](http://testsynergyclient.instavc.com/screenshot/log_in_2.png) 
-1. Successfully logged in to instaVC.   
+* Successfully logged in to instaVC.   
 ![](http://testsynergyclient.instavc.com/screenshot/forgot_pwd_7.png)
