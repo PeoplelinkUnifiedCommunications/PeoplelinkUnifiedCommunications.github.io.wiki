@@ -1,7 +1,7 @@
 ### **BECOME A PARTNER Process**!!!   
 
 **Benefits of Partnership**    
-1. Free to join – no pre-payment    
+1. Free to join - no pre-payment    
 1. Full technical support   
 1. License for internal usage and trial licenses for customers
 
