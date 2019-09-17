@@ -3,7 +3,8 @@
 
 ### **instaVC Website**
 * [**Sign Up Process**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Sign-Up-Page)    
-* [**Start a trial**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Start-a-Trial)  
+* [**START A TRIAL**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Start-a-Trial)  
+* [**BECOME A PARTNER**]()
 
 ### **instaVC Application**    
   
