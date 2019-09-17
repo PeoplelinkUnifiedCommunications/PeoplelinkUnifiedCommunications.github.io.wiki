@@ -39,3 +39,11 @@ Click on **SIGN IN** button
 ![](http://testsynergyclient.instavc.com/screenshot/become_partner_9.png)   
 * Successfully **logged in** to the application!!!    
 ![](http://testsynergyclient.instavc.com/screenshot/become_partner_10.png)
+### **Logging in to instaVC with GoLive platform**
+1. Click on **LIVE** module    
+Click on **GET STARTED** button. This will navigate to the **instaVC Log In page**   
+![](http://testsynergyclient.instavc.com/screenshot/become_partner_11.png)   
+1. Enter the **Email Id** and **Password**. Click on **Log In** button
+![](http://testsynergyclient.instavc.com/screenshot/become_partner_12.png)   
+* You are in **instaVC Dashboard** now!!! 
+![](http://testsynergyclient.instavc.com/screenshot/become_partner_13.png)
