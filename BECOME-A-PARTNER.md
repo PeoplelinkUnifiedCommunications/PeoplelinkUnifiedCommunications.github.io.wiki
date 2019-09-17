@@ -34,3 +34,8 @@
 ![](http://testsynergyclient.instavc.com/screenshot/become_partner_7.png)    
 * After the Signup is done, please click on **LogIn** button 
 ![](http://testsynergyclient.instavc.com/screenshot/become_partner_8.png)
+1. Enter the **Username** and **Password**.    
+Click on **SIGN IN** button
+![](http://testsynergyclient.instavc.com/screenshot/become_partner_9.png)   
+* Successfully **logged in** to the application!!!    
+![](http://testsynergyclient.instavc.com/screenshot/become_partner_10.png)
