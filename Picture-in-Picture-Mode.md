@@ -15,5 +15,5 @@
 
 ### **TOGGLING**    
 * ![](http://testsynergyclient.instavc.com/screenshot/toggle_1.png)   
-This feature allows us to toggle between the screens changing the positions    
+* This feature allows us to toggle **between the screens** changing the positions    
 ![](http://testsynergyclient.instavc.com/screenshot/toggle_2.png)
