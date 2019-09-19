@@ -8,4 +8,8 @@
 * At the **participant’s side**, the whiteboard will appear as below
 ![](http://testsynergyclient.instavc.com/screenshot/Whiteboard_3.png)    
 * Whiteboard has options at the top right corner of the screen such as **“Save whiteboard as image”, “Save whiteboard as JSON”, “Upload the image to whiteboard”, “Load saved JSON to whiteboard”, “Share whiteboard(URL will be copied)**”.
-![](http://testsynergyclient.instavc.com/screenshot/whiteboard_4.png)
+![](http://testsynergyclient.instavc.com/screenshot/whiteboard_4.png)   
+* At the participant's side, the view would appear like below. 
+![](http://testsynergyclient.instavc.com/screenshot/toggle_3.png)     
+
+![](http://testsynergyclient.instavc.com/screenshot/toggle_4.png)
