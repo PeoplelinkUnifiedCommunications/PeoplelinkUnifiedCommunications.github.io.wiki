@@ -20,7 +20,7 @@
 * [**Camera/ Microphone/ Speakrers Settings**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Camera--Microphone--Speaker-settings)    
 * [**Changing Aspect Ratio/ Full Scale During The VC**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/CHANGING--ASPECT-RATIO--FULL-SCALE-DURING-THE-VC)    
 * [**Screen share**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/SCREEN-SHARE)
-* [**Pictire-in-Picture Mode**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Picture-in-Picture-Mode)
+* [**Pictire-in-Picture Mode/ Toggling**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Picture-in-Picture-Mode)
 * [**Chat**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/CHAT)       
 * [**Whiteboard**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/WHITEBOARD)     
 * [**Settings**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/SETTINGS)   
