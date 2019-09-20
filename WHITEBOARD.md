@@ -11,14 +11,15 @@
 ![](http://testsynergyclient.instavc.com/screenshot/whiteboard_4.png)   
 ### **Participant's Side**
 * At the participant's side, the view would appear like below.  
-* If the participant wants to share whiteboard screen with the host, then clicking on the "**REQUEST FOR ACCESS**" button at the bottom right corner of the screen will send a pop-up message to the **host to grant permission**.    
+* If the participant wants to share the whiteboard screen with the host, then clicking on the "**REQUEST FOR ACCESS**" button at the bottom right corner of the screen will send a pop-up message to the **host to grant permission**.    
 1. Click on **REQUEST FOR ACCESS** button.    
 ![](http://testsynergyclient.instavc.com/screenshot/toggle_3.png)    
-![](http://testsynergyclient.instavc.com/screenshot/whiteboard_request.png)   
-### **Host Side**    
-1. At the host side, the pop-up window shows up with the options to "**Allow**" and "**Deny**" for permission to share the screen of the participant.    
-1. Click on **Allow** button
-![](http://testsynergyclient.instavc.com/screenshot/whiteboard_access.png)  
-
+![](http://testsynergyclient.instavc.com/screenshot/whiteboard_request.png)    
 1. If the host declines the access, the pop-up window would show as declined.   
 ![](http://testsynergyclient.instavc.com/screenshot/whiteboard_6.png) 
+### **Host Side**    
+1. At the host side, the pop-up window shows up with the options to "**Allow**" and "**Deny**" for permission to share the screen of the participant.    
+1. Click on **Allow** button to grant access to the participant  
+![](http://testsynergyclient.instavc.com/screenshot/whiteboard_access.png)  
+1. Click on **Deny** button if you wish not to grant permission to the participant  
+![](http://testsynergyclient.instavc.com/screenshot/whiteboard_8.png)
