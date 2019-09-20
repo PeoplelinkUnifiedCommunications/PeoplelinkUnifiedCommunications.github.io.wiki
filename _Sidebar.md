@@ -16,15 +16,15 @@
 * [**Buy Now**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/BUY-NOW)    
 
 ### **instaVC Features**   
-* [**Inviting Participants Before The VC**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Inviting-Participants-Before-The-VC)     
-* [**Inviting Participants During The VC**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Inviting-Participants-During-The-VC)    
-* [**Camera/ Microphone/ Speakrers Settings**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Camera--Microphone--Speaker-settings)    
-* [**Changing Aspect Ratio/ Full Scale During The VC**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/CHANGING--ASPECT-RATIO--FULL-SCALE-DURING-THE-VC)     
-* [**Pictire-in-Picture Mode/ Toggling**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Picture-in-Picture-Mode)
-* [**Settings**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/SETTINGS)    
-* [**Whiteboard**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/WHITEBOARD)     
-* [**Screen share**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/SCREEN-SHARE)
-* [**Chat**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/CHAT)      
+* [**Inviting Participants Before The VC**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Inviting-Participants-Before-The-VC)      
+* [**Inviting Participants During The VC**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Inviting-Participants-During-The-VC)      
+* [**Camera/ Microphone/ Speakrers Settings**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Camera--Microphone--Speaker-settings)      
+* [**Changing Aspect Ratio/ Full Scale During The VC**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/CHANGING--ASPECT-RATIO--FULL-SCALE-DURING-THE-VC)        
+* [**Pictire-in-Picture Mode/ Toggling**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Picture-in-Picture-Mode)     
+* [**Settings**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/SETTINGS)      
+* [**Whiteboard**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/WHITEBOARD)      
+* [**Screen share**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/SCREEN-SHARE)  
+* [**Chat**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/CHAT)         
 
 * [**Troubleshooting Section**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Troubleshooting-Section)
 
