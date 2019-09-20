@@ -11,5 +11,5 @@
 ![](http://testsynergyclient.instavc.com/screenshot/whiteboard_4.png)   
 * At the participant's side, the view would appear like below. 
 ![](http://testsynergyclient.instavc.com/screenshot/toggle_3.png)     
-
+--- need to change.. The participant's name is coming instead of hostname while requesting to share the whiteboard with the host.
 ![](http://testsynergyclient.instavc.com/screenshot/toggle_4.png)
