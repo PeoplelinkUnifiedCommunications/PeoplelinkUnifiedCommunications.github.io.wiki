@@ -15,7 +15,7 @@ Click on **PUBLISH** button
 ![](http://testsynergyclient.instavc.com/screenshot/add_devices_4.png)      
 * Now the **device** has been added    
 ![](http://testsynergyclient.instavc.com/screenshot/add_devices_5.png)   
-1. If you wish to **STOP** the newly added device in the VC then,   
+4. If you wish to **STOP** the newly added device in the VC then,   
 Click on **Add Devices** button     
 Click **Stop** 
 ![](http://testsynergyclient.instavc.com/screenshot/add_devices_10.png)
