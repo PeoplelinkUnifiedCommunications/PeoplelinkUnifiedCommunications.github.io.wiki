@@ -1,6 +1,6 @@
 ### **INVITE**     
 * Inviting participants to the VC can be done during the Video Conference.
-For inviting the users/ participants to the VC when the conference is going on, please check on the below steps.  
+* For inviting the users/ participants to the VC when the conference is going on, please check on the below steps.  
 
 ### **STEPS**   
 1. Click on **INVITE** option at the bottom right corner of the Conference page   
