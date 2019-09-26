@@ -18,7 +18,16 @@
 ![](http://testsynergyclient.instavc.com/screenshot/participants_9.png)
 1. Clicking on the **video icon** will freeze the particular participant in the VC   
 ![](http://testsynergyclient.instavc.com/screenshot/participants_11.png)
-### **No Audio-Video icon**   
+### **No Audio-Video**   
 ![](http://testsynergyclient.instavc.com/screenshot/participants_12.png)
 * Clicking on **No Audio-Video icon** will mute both the Audio and Video of the participant's.  
-* This can be **undone**    
+* This can be **undone** by clicking on the same button.     
+1. Click on **No Audio-Video icon**
+![](http://testsynergyclient.instavc.com/screenshot/participants_14.png)    
+
+1. The **count** of participants remains the **same** in the participant's list but the **Audio-Video** of the particular participant got **muted**.   
+![](http://testsynergyclient.instavc.com/screenshot/participants_15.png)   
+### **Unmute Audio-Video**
+![](http://testsynergyclient.instavc.com/screenshot/participants_16.png)   
+1. Click on **Unmute Audio-Video icon** to get the participant back to join the VC.   
+![](http://testsynergyclient.instavc.com/screenshot/participants_17.png)
