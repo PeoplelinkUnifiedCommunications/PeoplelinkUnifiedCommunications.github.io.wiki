@@ -26,7 +26,7 @@
 * [**Screen share**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/SCREEN-SHARE)  
 * [**Chat**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/CHAT)         
 * [**Add Devices**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/ADD-Devices)    
-* [**Info**]()   
+* [**Info**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Info)   
 * [**Full Screen**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Full-Screen)   
 * [**Invite**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Invite)    
 * [**Participants**](https://github.com/PeoplelinkUnifiedCommunications/PeoplelinkUnifiedCommunications.github.io/wiki/Participants)   
