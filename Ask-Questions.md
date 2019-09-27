@@ -1,6 +1,6 @@
 ### **Ask Questions!!!**    
 ![](http://testsynergyclient.instavc.com/screenshot/askquestions_1.png)   
-* The **Asking Questions** feature will be enabled to all the participants in the VC.   
+* The "**Ask Questions**" feature will be enabled to all the participants in the VC.   
 ### Participant Side      
 1. Click on **Ask Questions icon**      
 ![](http://testsynergyclient.instavc.com/screenshot/askquestions_2.png)    
