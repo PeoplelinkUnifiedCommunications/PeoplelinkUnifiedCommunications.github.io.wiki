@@ -15,4 +15,18 @@
 1. The end-user/ participant can join the meeting **without an invitation** from the host with just the meeting ID.        
 1. If a user **doesn’t have an account** on instaVC, this meeting ID would let him/ her **join** the Video Conference without having to create one.     
 1. The **Regenerate** option will create a **new ID** every time we click on the **Regenerate button**.    
-![](http://testsynergyclient.instavc.com/screenshot/meetingid_7.png)
+![](http://testsynergyclient.instavc.com/screenshot/meetingid_7.png)    
+### Joining the VC with just the Meeting ID    
+* The host needs to provide a meeting ID to the participant who wants to share the screen with the host.   
+* Below are the **steps** for **sharing the screen** with Host without possessing an account on instaVC.  
+1. Click on the **Link: https://share.instavc.com/wireless-share**    
+![](http://testsynergyclient.instavc.com/screenshot/meetingid_8.png)     
+1. Enter the **meeting ID** provided by the **host**     
+Click on **JOIN** button
+![](http://testsynergyclient.instavc.com/screenshot/meetingid_10.png)    
+1. The participant will be redirected to the **SCREEN SHARE** page     
+Click on the **SCREEN SHARE** button.   
+![](http://testsynergyclient.instavc.com/screenshot/meetingid_11.png)   
+1. A pop-up window would appear on the screen.  
+Select the window which you would like to share with the host.   
+Click on the **Share** button.  
